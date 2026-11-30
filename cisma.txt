@@ -1,6 +1,6 @@
 CISMA-CANAL 1
-versao=0.40
-protocolo=2615
+versao=0.41
+protocolo=2616
 lancador=1;lancador-1;CismaLancador.exe;872960;b38c03b716b85cb95568131a76ba049de3b3999940c4403fa287260427964e96
 base=0.35;base-0.35;8d79c6e95c25a27bd32fdd8b9670170b504657b4aeaee490b0685cafe2c744be;12459839908
 remendo=0.35;0.36;r-0.35_0.36;08f8956dfe666fed6a5bb178717798a9c8d2fa24c3b3e79b21a1a4f0d309d9d6;298609018;1992294400
@@ -8,6 +8,7 @@ remendo=0.36;0.37;r-0.36_0.37;b608e68eb26a37afa8a04b45fccf9865329b779b7cfe9c5e4f
 remendo=0.37;0.38;r-0.37_0.38;2f8d7f574f8fd2e41c18ea049250d929f1c8b4f006400dc70752aa4eb0d03495;131217699;1992294400
 remendo=0.38;0.39;r-0.38_0.39;3da7735705df1130c771d0c9c5cb4cab284773ccfc67635e2abcee73de5eb058;152948395;1992294400
 remendo=0.39;0.40;r-0.39_0.40;254579ce8ec91a6b2f160b5eaa72677a459834b7cee40e453ee6b2424b0be3b7;304906904;1992294400
+remendo=0.40;0.41;r-0.40_0.41;40a6e3d61091c12d5cf82dd209aba23eea97eafdbdfcdfcd55e99ab50deb23bb;283195174;1992294400
 nota=0.35;- Guerreiro: a terceira suprema, na tecla R - a Ruptura Carmesim, mirada no chão
 nota=0.35;- Ruptura: sete talhos prendem o bando, cada golpe rasga o céu e a lâmina colossal sobe
 nota=0.35;- Ruptura: um corte só liga tudo e os talhos rebentam - o bando preso cai de uma vez
@@ -60,4 +61,11 @@ nota=0.40;- Duelista: RITMO da Execução, A LÂMINA DE VIDRO: a tecla 3 de novo
 nota=0.40;- Mago: suprema nova na tecla Y, LANÇA DOS CÉUS: segure a tecla (o céu fecha e três raios forjam uma lança de raio na mão dele), mire o chão e solte: a lança crava, o raio do juízo cai nela e atordoa tudo em volta
 nota=0.40;- Mago: SOLSTÍCIO novo (tecla 4) e ÁRVORE DO TROVÃO nova (tecla 2)
 nota=0.40;- Guerreiro: as três supremas (R, T e Y) no mesmo ritmo, cerca de 4 segundos cada
+nota=0.41;- Mago: suprema nova no T, CAVALEIRO DO COMETA (no lugar do Zero Absoluto): mire o chão (o anel mostra o alcance e a área) e confirme no clique. Ele some para o céu, um portão de runas se abre lá no alto e ele desce DE PÉ em cima de um cometa de 12 m, com a cauda de fogo atrás
+nota=0.41;- Cavaleiro do Cometa: leve o ponto da queda com a mira enquanto ele desce. No último instante ele salta para trás e pousa de frente para você: o cometa arrasa tudo em 11 m, deixa Brasa e o chão em chamas por 5 s, e a rocha fica cravada na cratera. Custa três orbes
+nota=0.41;- Mago: suprema nova no R, CONCÍLIO DOS DOZE (no lugar do Sol Cadente): mire o chão (o anel mostra o alcance e o aro de 14 m) e confirme no clique. Ele crava as mãos no chão e se desfaz, doze cópias dele saem de doze portais em volta do lugar, ele reaparece no ar e rege: os doze disparam numa esfera que puxa os inimigos
+nota=0.41;- Concílio dos Doze: leve a esfera com a mira enquanto ele rege. Ela BEBE as marcas de quem pega: bebeu Brasa, todos queimam; Geada, todos congelam; Carga, todos ficam atordoados; as três, o ECLIPSE. Ele fecha o punho e tudo estoura. Custa três orbes
+nota=0.41;- Mago: os textos da árvore de talentos foram acertados com as magias novas (Solstício, Árvore do Trovão, Lança dos Céus e Concílio dos Doze)
+nota=0.41;- Duelista: Ascensão Lunar (4) refeita: o raio estala no chão, ela sobe num corte que lança o grupo (meia-lua gigante), três travessias-relâmpago no ar fecham um círculo de luas, foco no alto e o Raio Lunar crava todos no chão.
+nota=0.41;- Duelista: ritmo novo da Ascensão, a LUA CHEIA (4 de novo no foco): o tempo congela, uma lua cheia de 8 m surge atrás do grupo, seis cortes em zigue-zague riscam a lua, ela parte a lua ao meio, pousa e tudo explode atrás dela (+1 Marca). Ela fica livre 0,72 s depois do aperto.
 FIM
