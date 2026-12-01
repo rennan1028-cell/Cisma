@@ -1,6 +1,6 @@
 CISMA-CANAL 1
-versao=0.43
-protocolo=2618
+versao=0.44
+protocolo=2619
 lancador=1;lancador-1;CismaLancador.exe;872960;b38c03b716b85cb95568131a76ba049de3b3999940c4403fa287260427964e96
 base=0.35;base-0.35;8d79c6e95c25a27bd32fdd8b9670170b504657b4aeaee490b0685cafe2c744be;12459839908
 remendo=0.35;0.36;r-0.35_0.36;08f8956dfe666fed6a5bb178717798a9c8d2fa24c3b3e79b21a1a4f0d309d9d6;298609018;1992294400
@@ -11,6 +11,7 @@ remendo=0.39;0.40;r-0.39_0.40;254579ce8ec91a6b2f160b5eaa72677a459834b7cee40e453e
 remendo=0.40;0.41;r-0.40_0.41;40a6e3d61091c12d5cf82dd209aba23eea97eafdbdfcdfcd55e99ab50deb23bb;283195174;1992294400
 remendo=0.41;0.42;r-0.41_0.42;20ff720160bf51e625442ea9d732fbfcc801abf23938070042b698eca7a89842;131971275;1992294400
 remendo=0.42;0.43;r-0.42_0.43;87e64ee252b7999c9075eeef0a8d9770dddd9b8c0c4e3d63117ef543c8bb45e2;150331182;1992294400
+remendo=0.43;0.44;r-0.43_0.44;66c596b3f71df6496361ed8ec2da6669745dd278a82aa921175d02b1b0f4ed36;178239881;1992294400
 nota=0.35;- Guerreiro: a terceira suprema, na tecla R - a Ruptura Carmesim, mirada no chão
 nota=0.35;- Ruptura: sete talhos prendem o bando, cada golpe rasga o céu e a lâmina colossal sobe
 nota=0.35;- Ruptura: um corte só liga tudo e os talhos rebentam - o bando preso cai de uma vez
@@ -79,4 +80,12 @@ nota=0.43;- O corte prende quem está na linha, e cada preso fica com um fio de 
 nota=0.43;- Ela dá as costas ao corte e crava as lâminas no chão: essa é a hora de apertar o ATAQUE (ou a T). Boa engrossa o golpe; na mosca é o CISMA PERFEITO (mais dano e os inimigos ficam Expostos).
 nota=0.43;- Um instante depois O MUNDO SE PARTE: a tela racha no meio, o céu abre em duas metades, a fenda no chão solta luz e rachaduras, um muro de luz sobe e cada inimigo é arremessado para o seu lado (crítico garantido). Com a batida, um segundo corte passa por dentro da fenda e pega os arremessados no ar.
 nota=0.43;- O dano total é o mesmo de antes; a recarga e a fúria também.
+nota=0.44;- Duelista: a suprema Y foi refeita do zero — LUA DE SANGUE, O DEMÔNIO INTERIOR. Segure a Y para mirar o círculo no chão (até 14 m) e solte: ela crava as lâminas na própria sombra, a lua vermelha nasce e o demônio toma o corpo dela (armadura preta rachada em brasa, chifres, a máscara).
+nota=0.44;- A CAÇADA: cinco botes rasantes cruzam a área em estrela. Cada bote abre um ferimento que sangra e deixa uma CICATRIZ pendurada no ar, que corta de novo quem a atravessar. A sombra dela fica presa no chão onde as lâminas entraram.
+nota=0.44;- A sombra corre para o outro lado, se levanta como um segundo demônio, e as duas giram: duas LUAS DE CORTE se cruzam no meio.
+nota=0.44;- A BATIDA: ela vira para você e a máscara racha — aperte o ATAQUE (ou a Y) nessa hora. Na batida, presas gigantes sobem do chão em volta dos inimigos, a boca se fecha, puxa todos para o meio e estoura (crítico garantido); a lua racha e cada inimigo devorado devolve vida a ela. Na mosca, o estouro e a cura são maiores.
+nota=0.44;- Sem a batida, a máscara se estilhaça e o final é só um corte fraco.
+nota=0.44;- A fúria e a recarga são as mesmas da Lua de Sangue antiga. Os efeitos da magia agora são todos em rubro e brasa.
+nota=0.44;- A dica da suprema T (Cisma, o Corte Único) agora descreve a magia nova da 0.43.
+nota=0.44;- Fluidez: o primeiro golpe da sessão não engasga mais. As telas dos golpes (borrão, vinheta, corte) e o letreiro da R agora entram carregados com o jogo, em vez de serem lidos do disco na hora do golpe.
 FIM
