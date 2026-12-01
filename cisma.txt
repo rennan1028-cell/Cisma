@@ -1,6 +1,6 @@
 CISMA-CANAL 1
-versao=0.42
-protocolo=2617
+versao=0.43
+protocolo=2618
 lancador=1;lancador-1;CismaLancador.exe;872960;b38c03b716b85cb95568131a76ba049de3b3999940c4403fa287260427964e96
 base=0.35;base-0.35;8d79c6e95c25a27bd32fdd8b9670170b504657b4aeaee490b0685cafe2c744be;12459839908
 remendo=0.35;0.36;r-0.35_0.36;08f8956dfe666fed6a5bb178717798a9c8d2fa24c3b3e79b21a1a4f0d309d9d6;298609018;1992294400
@@ -10,6 +10,7 @@ remendo=0.38;0.39;r-0.38_0.39;3da7735705df1130c771d0c9c5cb4cab284773ccfc67635e2a
 remendo=0.39;0.40;r-0.39_0.40;254579ce8ec91a6b2f160b5eaa72677a459834b7cee40e453ee6b2424b0be3b7;304906904;1992294400
 remendo=0.40;0.41;r-0.40_0.41;40a6e3d61091c12d5cf82dd209aba23eea97eafdbdfcdfcd55e99ab50deb23bb;283195174;1992294400
 remendo=0.41;0.42;r-0.41_0.42;20ff720160bf51e625442ea9d732fbfcc801abf23938070042b698eca7a89842;131971275;1992294400
+remendo=0.42;0.43;r-0.42_0.43;87e64ee252b7999c9075eeef0a8d9770dddd9b8c0c4e3d63117ef543c8bb45e2;150331182;1992294400
 nota=0.35;- Guerreiro: a terceira suprema, na tecla R - a Ruptura Carmesim, mirada no chão
 nota=0.35;- Ruptura: sete talhos prendem o bando, cada golpe rasga o céu e a lâmina colossal sobe
 nota=0.35;- Ruptura: um corte só liga tudo e os talhos rebentam - o bando preso cai de uma vez
@@ -73,4 +74,9 @@ nota=0.42;- Duelista: a suprema R, ANTES DO TROVÃO, ganhou o cenário de suprem
 nota=0.42;- Antes do Trovão: cada canto do zigue-zague leva um raio em pé e o caminho inteiro fica aceso no chão até o trovão.
 nota=0.42;- Antes do Trovão: no silêncio, um relâmpago rasga o céu de lado a lado. No trovão ele estoura junto com as colunas de raio, e depois o dia volta.
 nota=0.42;- Antes do Trovão: a postura dura um pouco mais (0,85 s, era 0,45) para o céu fechar. O resto é igual: mira, seis traços, a tecla no ritmo rouba 2 s, retorno e trovão duplo.
+nota=0.43;- Duelista: a suprema T foi refeita do zero — CISMA, O CORTE ÚNICO. Um corte só, que parte o mundo. Segure a T para mirar a linha (até 32 m) e solte: o mundo perde a cor (só na sua tela), o céu fecha e as duas lâminas descem.
+nota=0.43;- O corte prende quem está na linha, e cada preso fica com um fio de luz em pé por dentro dele: já foram cortados, só ainda não sabem.
+nota=0.43;- Ela dá as costas ao corte e crava as lâminas no chão: essa é a hora de apertar o ATAQUE (ou a T). Boa engrossa o golpe; na mosca é o CISMA PERFEITO (mais dano e os inimigos ficam Expostos).
+nota=0.43;- Um instante depois O MUNDO SE PARTE: a tela racha no meio, o céu abre em duas metades, a fenda no chão solta luz e rachaduras, um muro de luz sobe e cada inimigo é arremessado para o seu lado (crítico garantido). Com a batida, um segundo corte passa por dentro da fenda e pega os arremessados no ar.
+nota=0.43;- O dano total é o mesmo de antes; a recarga e a fúria também.
 FIM
