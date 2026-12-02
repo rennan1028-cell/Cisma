@@ -1,6 +1,6 @@
 CISMA-CANAL 1
-versao=0.44
-protocolo=2619
+versao=0.45
+protocolo=2620
 lancador=1;lancador-1;CismaLancador.exe;872960;b38c03b716b85cb95568131a76ba049de3b3999940c4403fa287260427964e96
 base=0.35;base-0.35;8d79c6e95c25a27bd32fdd8b9670170b504657b4aeaee490b0685cafe2c744be;12459839908
 remendo=0.35;0.36;r-0.35_0.36;08f8956dfe666fed6a5bb178717798a9c8d2fa24c3b3e79b21a1a4f0d309d9d6;298609018;1992294400
@@ -12,6 +12,7 @@ remendo=0.40;0.41;r-0.40_0.41;40a6e3d61091c12d5cf82dd209aba23eea97eafdbdfcdfcd55
 remendo=0.41;0.42;r-0.41_0.42;20ff720160bf51e625442ea9d732fbfcc801abf23938070042b698eca7a89842;131971275;1992294400
 remendo=0.42;0.43;r-0.42_0.43;87e64ee252b7999c9075eeef0a8d9770dddd9b8c0c4e3d63117ef543c8bb45e2;150331182;1992294400
 remendo=0.43;0.44;r-0.43_0.44;66c596b3f71df6496361ed8ec2da6669745dd278a82aa921175d02b1b0f4ed36;178239881;1992294400
+remendo=0.44;0.45;r-0.44_0.45;3f2045a70f05787075556f44c512cdeb4db228764effe6e98f08cb06967aff68;145314854;1992294400
 nota=0.35;- Guerreiro: a terceira suprema, na tecla R - a Ruptura Carmesim, mirada no chão
 nota=0.35;- Ruptura: sete talhos prendem o bando, cada golpe rasga o céu e a lâmina colossal sobe
 nota=0.35;- Ruptura: um corte só liga tudo e os talhos rebentam - o bando preso cai de uma vez
@@ -88,4 +89,11 @@ nota=0.44;- Sem a batida, a máscara se estilhaça e o final é só um corte fra
 nota=0.44;- A fúria e a recarga são as mesmas da Lua de Sangue antiga. Os efeitos da magia agora são todos em rubro e brasa.
 nota=0.44;- A dica da suprema T (Cisma, o Corte Único) agora descreve a magia nova da 0.43.
 nota=0.44;- Fluidez: o primeiro golpe da sessão não engasga mais. As telas dos golpes (borrão, vinheta, corte) e o letreiro da R agora entram carregados com o jogo, em vez de serem lidos do disco na hora do golpe.
+nota=0.45;- Mago: magia nova na tecla C — TRINDADE ELEMENTAL. Escolha o ponto no chão (até 16 m): três selos de runas acendem em volta dele e disparam em fila, em menos de um segundo.
+nota=0.45;- FOGO: ele arremessa um estilhaço de meteoro por dentro do selo dourado; explode no alvo e deixa BRASA.
+nota=0.45;- GELO: uma fenda corre pelo chão e uma coroa de espinhos de gelo brota em volta do alvo; deixa GEADA.
+nota=0.45;- RAIO: ele salta para trás e um raio do céu estilhaça os espinhos; deixa CARGA. Quem anda para o lado ainda escapa do raio.
+nota=0.45;- Vale sempre como magia SINTONIZADA, acende um orbe e deixa a roda dos elementos no Raio. Recarga de 14 s, área de 3,8 m.
+nota=0.45;- No Transe Arcano a Trindade sai na hora. Depois do Translocar ela sai também do Eco.
+nota=0.45;- Ícone próprio na barra e no livro das habilidades (K); o nome aparece em cima da barra ao conjurar.
 FIM
