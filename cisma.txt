@@ -1,6 +1,6 @@
 CISMA-CANAL 1
-versao=0.45
-protocolo=2620
+versao=0.46
+protocolo=2621
 lancador=1;lancador-1;CismaLancador.exe;872960;b38c03b716b85cb95568131a76ba049de3b3999940c4403fa287260427964e96
 base=0.35;base-0.35;8d79c6e95c25a27bd32fdd8b9670170b504657b4aeaee490b0685cafe2c744be;12459839908
 remendo=0.35;0.36;r-0.35_0.36;08f8956dfe666fed6a5bb178717798a9c8d2fa24c3b3e79b21a1a4f0d309d9d6;298609018;1992294400
@@ -13,6 +13,7 @@ remendo=0.41;0.42;r-0.41_0.42;20ff720160bf51e625442ea9d732fbfcc801abf23938070042
 remendo=0.42;0.43;r-0.42_0.43;87e64ee252b7999c9075eeef0a8d9770dddd9b8c0c4e3d63117ef543c8bb45e2;150331182;1992294400
 remendo=0.43;0.44;r-0.43_0.44;66c596b3f71df6496361ed8ec2da6669745dd278a82aa921175d02b1b0f4ed36;178239881;1992294400
 remendo=0.44;0.45;r-0.44_0.45;3f2045a70f05787075556f44c512cdeb4db228764effe6e98f08cb06967aff68;145314854;1992294400
+remendo=0.45;0.46;r-0.45_0.46;d5e9f0c777a65cd60c548fe2059f01022b822abd8bdc9c1af99b6153c9866852;132048498;1992294400
 nota=0.35;- Guerreiro: a terceira suprema, na tecla R - a Ruptura Carmesim, mirada no chão
 nota=0.35;- Ruptura: sete talhos prendem o bando, cada golpe rasga o céu e a lâmina colossal sobe
 nota=0.35;- Ruptura: um corte só liga tudo e os talhos rebentam - o bando preso cai de uma vez
@@ -96,4 +97,13 @@ nota=0.45;- RAIO: ele salta para trás e um raio do céu estilhaça os espinhos;
 nota=0.45;- Vale sempre como magia SINTONIZADA, acende um orbe e deixa a roda dos elementos no Raio. Recarga de 14 s, área de 3,8 m.
 nota=0.45;- No Transe Arcano a Trindade sai na hora. Depois do Translocar ela sai também do Eco.
 nota=0.45;- Ícone próprio na barra e no livro das habilidades (K); o nome aparece em cima da barra ao conjurar.
+nota=0.46;- Guerreiro, Mago e Duelista: o ANDAR refeito com as animações que a Epic fez para o corpo de cada herói (arrancada, freada, queda), no mesmo sistema da Arqueira.
+nota=0.46;- A corrida agora anda no ritmo da velocidade de verdade: o pé não patina mais.
+nota=0.46;- Arrancada: o herói agacha, empurra o chão e sai inclinado. Freada: joga o corpo para trás, planta o pé e assenta. Pulo: a queda tem peso.
+nota=0.46;- O tronco olha para onde o herói corre, e não mais para a mira da câmera.
+nota=0.46;- Guerreiro de escudo erguido ou batendo: as pernas andam para o lado em que ele vai (frente, lados, costas).
+nota=0.46;- Câmera: quando ela encosta numa parede, caixa ou pilar, o herói some por um instante em vez de a câmera entrar dentro do boneco.
+nota=0.46;- Montaria: a armadura não fica mais presa na pose de sela depois de descer do lobo.
+nota=0.46;- Habilidade que desloca o herói (travessia, teleporte, pose no ar) não atravessa mais parede, teto nem chão — vale para todas as classes. Era o que jogava a Duelista para fora da galeria com a Execução Dimensional.
+nota=0.46;- Quem cair para fora do mapa, por qualquer motivo, volta sozinho ao último chão firme em que pisou.
 FIM
