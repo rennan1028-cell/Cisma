@@ -1,6 +1,6 @@
 CISMA-CANAL 1
-versao=0.46
-protocolo=2621
+versao=0.47
+protocolo=2622
 lancador=1;lancador-1;CismaLancador.exe;872960;b38c03b716b85cb95568131a76ba049de3b3999940c4403fa287260427964e96
 base=0.35;base-0.35;8d79c6e95c25a27bd32fdd8b9670170b504657b4aeaee490b0685cafe2c744be;12459839908
 remendo=0.35;0.36;r-0.35_0.36;08f8956dfe666fed6a5bb178717798a9c8d2fa24c3b3e79b21a1a4f0d309d9d6;298609018;1992294400
@@ -14,6 +14,7 @@ remendo=0.42;0.43;r-0.42_0.43;87e64ee252b7999c9075eeef0a8d9770dddd9b8c0c4e3d6311
 remendo=0.43;0.44;r-0.43_0.44;66c596b3f71df6496361ed8ec2da6669745dd278a82aa921175d02b1b0f4ed36;178239881;1992294400
 remendo=0.44;0.45;r-0.44_0.45;3f2045a70f05787075556f44c512cdeb4db228764effe6e98f08cb06967aff68;145314854;1992294400
 remendo=0.45;0.46;r-0.45_0.46;d5e9f0c777a65cd60c548fe2059f01022b822abd8bdc9c1af99b6153c9866852;132048498;1992294400
+remendo=0.46;0.47;r-0.46_0.47;0d8f6e36c548792419ca6e053fa110b55a13f15bca790fd77dcbe8ef5453023f;683358824;1992294400
 nota=0.35;- Guerreiro: a terceira suprema, na tecla R - a Ruptura Carmesim, mirada no chão
 nota=0.35;- Ruptura: sete talhos prendem o bando, cada golpe rasga o céu e a lâmina colossal sobe
 nota=0.35;- Ruptura: um corte só liga tudo e os talhos rebentam - o bando preso cai de uma vez
@@ -106,4 +107,10 @@ nota=0.46;- Câmera: quando ela encosta numa parede, caixa ou pilar, o herói so
 nota=0.46;- Montaria: a armadura não fica mais presa na pose de sela depois de descer do lobo.
 nota=0.46;- Habilidade que desloca o herói (travessia, teleporte, pose no ar) não atravessa mais parede, teto nem chão — vale para todas as classes. Era o que jogava a Duelista para fora da galeria com a Execução Dimensional.
 nota=0.46;- Quem cair para fora do mapa, por qualquer motivo, volta sozinho ao último chão firme em que pisou.
+nota=0.47;- Guerreiro: o conjunto do grau 3 ganhou arte nova — armadura carmesim e dourada, elmo com coroa, leões nos ombros e nos joelhos.
+nota=0.47;- Guerreiro: com o conjunto do grau 3 completo, um círculo de runas acende sob os pés.
+nota=0.47;- Guerreiro: a arma do grau 3 agora é um espadão de duas mãos, e as luzes dele acendem conforme o refino da peça.
+nota=0.47;- O grau 3 pede nível 80: por enquanto ainda não dá para alcançar jogando.
+nota=0.47;- Duelista: as magias que sobem não atravessam mais o teto, e ela não fica mais presa no ar nem em cima de outro corpo.
+nota=0.47;- Duelista: os pousos (Golpe em Queda e os saltos) não usam mais monstros ou jogadores como chão.
 FIM
