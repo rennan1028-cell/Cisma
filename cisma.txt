@@ -1,6 +1,6 @@
 CISMA-CANAL 1
-versao=0.47
-protocolo=2622
+versao=0.48
+protocolo=2623
 lancador=1;lancador-1;CismaLancador.exe;872960;b38c03b716b85cb95568131a76ba049de3b3999940c4403fa287260427964e96
 base=0.35;base-0.35;8d79c6e95c25a27bd32fdd8b9670170b504657b4aeaee490b0685cafe2c744be;12459839908
 remendo=0.35;0.36;r-0.35_0.36;08f8956dfe666fed6a5bb178717798a9c8d2fa24c3b3e79b21a1a4f0d309d9d6;298609018;1992294400
@@ -15,6 +15,7 @@ remendo=0.43;0.44;r-0.43_0.44;66c596b3f71df6496361ed8ec2da6669745dd278a82aa92117
 remendo=0.44;0.45;r-0.44_0.45;3f2045a70f05787075556f44c512cdeb4db228764effe6e98f08cb06967aff68;145314854;1992294400
 remendo=0.45;0.46;r-0.45_0.46;d5e9f0c777a65cd60c548fe2059f01022b822abd8bdc9c1af99b6153c9866852;132048498;1992294400
 remendo=0.46;0.47;r-0.46_0.47;0d8f6e36c548792419ca6e053fa110b55a13f15bca790fd77dcbe8ef5453023f;683358824;1992294400
+remendo=0.47;0.48;r-0.47_0.48;11a38e987286fc38729d0b29bdb6fac6469eaecc8b5c76eb28eae0bc5dc7c602;459301152;1992294400
 nota=0.35;- Guerreiro: a terceira suprema, na tecla R - a Ruptura Carmesim, mirada no chão
 nota=0.35;- Ruptura: sete talhos prendem o bando, cada golpe rasga o céu e a lâmina colossal sobe
 nota=0.35;- Ruptura: um corte só liga tudo e os talhos rebentam - o bando preso cai de uma vez
@@ -113,4 +114,17 @@ nota=0.47;- Guerreiro: a arma do grau 3 agora é um espadão de duas mãos, e as
 nota=0.47;- O grau 3 pede nível 80: por enquanto ainda não dá para alcançar jogando.
 nota=0.47;- Duelista: as magias que sobem não atravessam mais o teto, e ela não fica mais presa no ar nem em cima de outro corpo.
 nota=0.47;- Duelista: os pousos (Golpe em Queda e os saltos) não usam mais monstros ou jogadores como chão.
+nota=0.48;- Duelista: Golpe em Queda (pulo + clique) refeito — mortal com roda de luz, crava as duas lâminas no chão num X de rachadura e derruba quem está perto (+1 Marca).
+nota=0.48;- Duelista: Dança da Ruína (6) refeita — poço de sombra e 5 sombras dela atacando junto; ritmo Valsa da Ruína: 6 cortes de lâmina e velocidade em zigue-zague, fecha cruzando as lâminas.
+nota=0.48;- Duelista: Onda Cortante (clique direito) refeita — 3 cortes alternados que soltam meias-luas de 15 m (anda e corre sem travar); ritmo A Lâmina que Volta: a onda vira disco e volta até ela (+1 Marca).
+nota=0.48;- Duelista: Salto Sombrio, NOVO (Ctrl + direção) — vira sombra e desliza 7 m rente ao chão; a sombra que fica corta quem está perto (lento de 30 por cento, +1 Marca); ritmo Sombra Dupla: segundo salto e os vultos explodem em cortes.
+nota=0.48;- Duelista: Véu das Sombras (5) refeito — some em faíscas de sombra e quem joga a vê num manto transparente; Emboscada: brota no flanco das costas do alvo e a sombra dele o segura.
+nota=0.48;- Duelista: Instinto Letal (F) refeito — o Meio-Demônio: sombra em brasa pelo corpo, olhos vermelhos, críticos em meia-lua vermelha.
+nota=0.48;- Duelista: Sede de Lâmina refeita — as lâminas bebem sangue: redemoinho de sangue e um fio de sangue do alvo até a lâmina a cada golpe.
+nota=0.48;- Duelista: Risco de Luz (botão lateral 1) refeito — some num clarão, atravessa como risco branco-violeta, chega deslizando e os X estouram um atrás do outro; ritmo Trovão de Volta em zigue-zague.
+nota=0.48;- Duelista: Passo Fantasma (2) refeito — pisca 3 vezes em volta do alvo com um corte em cada, deixando fantasmas de luz que estilhaçam (o terceiro atordoa); ritmo O Quarto Passo: ela cai do alto e os fantasmas mergulham no alvo.
+nota=0.48;- Duelista: Ruptura (C) refeita — crava as duas lâminas e cada Marca vira uma lâmina de luz cravada no alvo, que se apagam uma por uma enquanto ele está atordoado (a última estoura quando ele se solta); ritmo Coroa de Lâminas: 8 lâminas caem do alto e cravam em volta dele (área).
+nota=0.48;- Arqueira: a tecla 1 agora é a Presa do Dragão — ela puxa o arco envolta em luz e um dragão de ouro salta de dentro dele: de longe passa por cima e mergulha no primeiro inimigo da mira; de perto atravessa o inimigo e sobe; o inimigo é arremessado para longe (chefes não saem do lugar) e o coice do tiro joga a Arqueira num mortal para trás.
+nota=0.48;- Arqueira: na Presa do Dragão, segurar A ou D na hora do tiro faz o mortal sair na diagonal.
+nota=0.48;- Câmera: a rodinha do mouse aproxima e afasta a câmera, em todas as classes.
 FIM
