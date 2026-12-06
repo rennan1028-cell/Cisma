@@ -1,6 +1,6 @@
 CISMA-CANAL 1
-versao=0.49
-protocolo=2624
+versao=0.50
+protocolo=2625
 lancador=1;lancador-1;CismaLancador.exe;872960;b38c03b716b85cb95568131a76ba049de3b3999940c4403fa287260427964e96
 base=0.35;base-0.35;8d79c6e95c25a27bd32fdd8b9670170b504657b4aeaee490b0685cafe2c744be;12459839908
 remendo=0.35;0.36;r-0.35_0.36;08f8956dfe666fed6a5bb178717798a9c8d2fa24c3b3e79b21a1a4f0d309d9d6;298609018;1992294400
@@ -17,6 +17,7 @@ remendo=0.45;0.46;r-0.45_0.46;d5e9f0c777a65cd60c548fe2059f01022b822abd8bdc9c1af9
 remendo=0.46;0.47;r-0.46_0.47;0d8f6e36c548792419ca6e053fa110b55a13f15bca790fd77dcbe8ef5453023f;683358824;1992294400
 remendo=0.47;0.48;r-0.47_0.48;11a38e987286fc38729d0b29bdb6fac6469eaecc8b5c76eb28eae0bc5dc7c602;459301152;1992294400
 remendo=0.48;0.49;r-0.48_0.49;23d8542e1728ef5ec18f799492afcb06cdf8d4f8e74e68a14bc72e4b4e6c0ff6;133019387;1992294400
+remendo=0.49;0.50;r-0.49_0.50;09c9ea4032f09f0f53a0031eb2e1b24ba2ff2fb4ecabe760968d25b91e577617;152563647;1992294400
 nota=0.35;- Guerreiro: a terceira suprema, na tecla R - a Ruptura Carmesim, mirada no chão
 nota=0.35;- Ruptura: sete talhos prendem o bando, cada golpe rasga o céu e a lâmina colossal sobe
 nota=0.35;- Ruptura: um corte só liga tudo e os talhos rebentam - o bando preso cai de uma vez
@@ -131,4 +132,9 @@ nota=0.48;- Câmera: a rodinha do mouse aproxima e afasta a câmera, em todas as
 nota=0.49;- Duelista: a tecla guardada não apaga mais o primeiro acerto da magia anterior.
 nota=0.49;- Duelista: a Execução (e a Sentença) não deixam mais um ponto de luz violeta no chão.
 nota=0.49;- Barra: as poções não ficam mais em cima das teclas novas da Duelista (T/Y).
+nota=0.50;- Todas as classes: corrida segurando Shift.
+nota=0.50;- Duelista: corte em disparada - clique enquanto corre e ela dá o bote no alvo.
+nota=0.50;- Duelista: Marcas só nas magias construtoras, energia ajustada e Véu com prazo.
+nota=0.50;- Mago: Árvore do Trovão (tecla 2) refeita - o raio cai no inimigo, arremessa o primeiro e salta para até cinco.
+nota=0.50;- Mago: bolha de choque e tremor de tela no acerto do raio.
 FIM
