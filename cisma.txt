@@ -1,6 +1,6 @@
 CISMA-CANAL 1
-versao=0.54
-protocolo=2629
+versao=0.55
+protocolo=2630
 lancador=1;lancador-1;CismaLancador.exe;872960;b38c03b716b85cb95568131a76ba049de3b3999940c4403fa287260427964e96
 base=0.35;base-0.35;8d79c6e95c25a27bd32fdd8b9670170b504657b4aeaee490b0685cafe2c744be;12459839908
 remendo=0.35;0.36;r-0.35_0.36;08f8956dfe666fed6a5bb178717798a9c8d2fa24c3b3e79b21a1a4f0d309d9d6;298609018;1992294400
@@ -22,6 +22,7 @@ remendo=0.50;0.51;r-0.50_0.51;7d9a352f0c2c04b0cd9283e3336a7de1204016b359e7a5b2e1
 remendo=0.51;0.52;r-0.51_0.52;77bafa9ae95f9b572bee79ed076a00eebf676d41c06c65dcf428e7afcaa3ec6c;145454109;1992294400
 remendo=0.52;0.53;r-0.52_0.53;1b70dddfb87ab3126cb46bb54018309e21211cdff7ea4d958d58b218c35fa274;148950812;1992294400
 remendo=0.53;0.54;r-0.53_0.54;8bb1ae4e3d1f02c8dbcf0186dd5d5dae568bec45c9f17772a6a1f2fc092fc5fb;154131148;1992294400
+remendo=0.54;0.55;r-0.54_0.55;a574732d322e4b7f7ee20940b663d3803d7de66760d55ae92051b6ed7b4f06d5;4591727728;1992294400
 nota=0.35;- Guerreiro: a terceira suprema, na tecla R - a Ruptura Carmesim, mirada no chão
 nota=0.35;- Ruptura: sete talhos prendem o bando, cada golpe rasga o céu e a lâmina colossal sobe
 nota=0.35;- Ruptura: um corte só liga tudo e os talhos rebentam - o bando preso cai de uma vez
@@ -157,4 +158,9 @@ nota=0.53;- Mago: depois de um movimento (Translocar, Passo do Raio ou Recuo Gla
 nota=0.54;- Mago: Eco Arcano (botão lateral 2 do mouse) - arranca de dentro do corpo uma cópia de cristal que dispara até o ponto mirado (até 12 m) e fica 6 s de pé; toda magia pesada sai dos dois (a da cópia vale a metade); apertar de novo troca os dois de lugar.
 nota=0.54;- Mago: Roda Viva (tecla 6, no lugar da Singularidade) - surfa no gelo em anel em volta do bando (a muralha de cristal fecha o cerco e puxa os monstros para o meio), decola em fogo e cai como raio no centro: dano de raio, fogo e gelo em três tempos; com a tecla da esquerda apertada a volta é pelo outro lado.
 nota=0.54;- Mago: o Translocar (Shift) não deixa mais o Eco: o Eco agora é tecla própria.
+nota=0.55;- Mago: Égide de Mana (tecla E) refeita - uma bolha de mana fecha em volta dele por 6 s e manda para a Mana a maior parte do dano; cada golpe racha a bolha; apertar E de novo (ou o fim do tempo) estoura tudo e empurra quem está perto - quanto mais rachada, maior o estouro. Sai correndo, sem cortar a magia.
+nota=0.55;- Mago: Passo do Raio (botão lateral 1) - pousa firme em ladeiras e as faíscas da freada saem no lugar certo.
+nota=0.55;- Jogo: bem menos engasgos na troca de classe e na primeira vez de cada magia - os efeitos e os corpos das classes agora são preparados na abertura, que por isso demora alguns segundos a mais.
+nota=0.55;- Jogo: as placas de nome dos monstros empilham em vez de ficar uma em cima da outra.
+nota=0.55;- Monstros: o Rato-Bruto desliza menos no fim da investida.
 FIM
