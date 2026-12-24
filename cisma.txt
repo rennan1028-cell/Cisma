@@ -1,6 +1,6 @@
 CISMA-CANAL 1
-versao=0.55
-protocolo=2630
+versao=0.56
+protocolo=2631
 lancador=1;lancador-1;CismaLancador.exe;872960;b38c03b716b85cb95568131a76ba049de3b3999940c4403fa287260427964e96
 base=0.35;base-0.35;8d79c6e95c25a27bd32fdd8b9670170b504657b4aeaee490b0685cafe2c744be;12459839908
 remendo=0.35;0.36;r-0.35_0.36;08f8956dfe666fed6a5bb178717798a9c8d2fa24c3b3e79b21a1a4f0d309d9d6;298609018;1992294400
@@ -23,6 +23,7 @@ remendo=0.51;0.52;r-0.51_0.52;77bafa9ae95f9b572bee79ed076a00eebf676d41c06c65dcf4
 remendo=0.52;0.53;r-0.52_0.53;1b70dddfb87ab3126cb46bb54018309e21211cdff7ea4d958d58b218c35fa274;148950812;1992294400
 remendo=0.53;0.54;r-0.53_0.54;8bb1ae4e3d1f02c8dbcf0186dd5d5dae568bec45c9f17772a6a1f2fc092fc5fb;154131148;1992294400
 remendo=0.54;0.55;r-0.54_0.55;a574732d322e4b7f7ee20940b663d3803d7de66760d55ae92051b6ed7b4f06d5;4591727728;1992294400
+remendo=0.55;0.56;r-0.55_0.56;0b32310e0a46e835798c130589ad82c8f5a823dd72ec7b1c4f33728cffe791e1;2016391165;1992294400
 nota=0.35;- Guerreiro: a terceira suprema, na tecla R - a Ruptura Carmesim, mirada no chão
 nota=0.35;- Ruptura: sete talhos prendem o bando, cada golpe rasga o céu e a lâmina colossal sobe
 nota=0.35;- Ruptura: um corte só liga tudo e os talhos rebentam - o bando preso cai de uma vez
@@ -163,4 +164,8 @@ nota=0.55;- Mago: Passo do Raio (botão lateral 1) - pousa firme em ladeiras e a
 nota=0.55;- Jogo: bem menos engasgos na troca de classe e na primeira vez de cada magia - os efeitos e os corpos das classes agora são preparados na abertura, que por isso demora alguns segundos a mais.
 nota=0.55;- Jogo: as placas de nome dos monstros empilham em vez de ficar uma em cima da outra.
 nota=0.55;- Monstros: o Rato-Bruto desliza menos no fim da investida.
+nota=0.56;- Mago: Instante Zero (tecla C) - segure para carregar um cometa de gelo nas mãos, andando se quiser; ao soltar ele joga o cometa para cima e acerta de bicicleta; no alvo a explosão para no ar e, quando o tempo volta, tudo desaba de uma vez; um toque rápido solta um cometa menor.
+nota=0.56;- Mago: a Trindade Elemental passou para a tecla Q.
+nota=0.56;- Guerreiro: Fúria Giratória (botão lateral 2) - um tornado de fogo.
+nota=0.56;- Jogo: o download ficou 1,7 GB menor.
 FIM
